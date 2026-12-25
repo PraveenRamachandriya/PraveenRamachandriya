@@ -15,16 +15,7 @@ I enjoy bridging hardware and software — from PCB design, instrumentation, and
 
 ---
 
-### 🚀 Featured Projects
 
-| Project | Stack | Highlights |
-| :--- | :--- | :--- |
-| [**`weigh_scale`**](https://github.com/PraveenRamachandriya/weigh_scale) | `Rust` · `Kotlin` · `Jetpack Compose` · `Python` · `BLE` · `SQLite` | **Local-First BLE Weight & BMI Tracker** — Reverse-engineered BLE smart scale protocols (`SSW526` / AC 27 / `0xFFB0` / `0x2A9D`) into a native Android app powered by a **Rust** core (UniFFI, bundled SQLite, clinical body composition math, A4 PDF export) + dynamic BMI/Visceral Fat UI + macOS Python (`bleak`) CLI. |
-| [**`RejsaCAN-ESP32`**](https://github.com/PraveenRamachandriya/RejsaCAN-ESP32) | `C++` · `ESP32` · `CAN Bus` | **ESP32 / ESP32-S3 CAN Interface** — Embedded CAN bus hardware/firmware running on 12V power with auto-shutdown support. |
-| [**`dmm-ver-1.1`**](https://github.com/PraveenRamachandriya/dmm-ver-1.1) & [**`ma`**](https://github.com/PraveenRamachandriya/ma) | `Electronics` · `Instrumentation` | **Digital Multimeter & Milliamp Measurement** — Hardware measurement and current-sensing instrumentation projects. |
-| [**`CS5013`**](https://github.com/PraveenRamachandriya/CS5013) | `Java` | **Computer Science Coursework** — Systems and software implementation exercises. |
-
----
 
 ### 🛠️ Tech Stack
 
